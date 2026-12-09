@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/forum-project/static/css/main.6a16a42c.css",
-    "main.js": "/forum-project/static/js/main.cc481d25.js",
+    "main.js": "/forum-project/static/js/main.ffb6f99e.js",
     "static/js/453.6c8c3736.chunk.js": "/forum-project/static/js/453.6c8c3736.chunk.js",
     "index.html": "/forum-project/index.html",
     "main.6a16a42c.css.map": "/forum-project/static/css/main.6a16a42c.css.map",
-    "main.cc481d25.js.map": "/forum-project/static/js/main.cc481d25.js.map",
+    "main.ffb6f99e.js.map": "/forum-project/static/js/main.ffb6f99e.js.map",
     "453.6c8c3736.chunk.js.map": "/forum-project/static/js/453.6c8c3736.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6a16a42c.css",
-    "static/js/main.cc481d25.js"
+    "static/js/main.ffb6f99e.js"
   ]
 }
