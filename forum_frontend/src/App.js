@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, Link, useNavigate } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import TopicsList from './components/TopicsList';
 import TopicDetail from './components/TopicDetail';
@@ -14,7 +14,7 @@ function App() {
     const handleLogout = () => {
         setAuthToken(null);
         setIsAuthenticated(false);
-        window.location.href = '/'; // Перезагрузка страницы
+        window.location.href = '/forum-project/';
     };
 
     // Обновляем состояние при загрузке

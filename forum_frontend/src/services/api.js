@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://127.0.0.1:8000/api/';
+const API_URL = 'https://babinaolesya111.pythonanywhere.com/api/';
 
 // Создаем экземпляр axios с базовым URL
 const api = axios.create({
